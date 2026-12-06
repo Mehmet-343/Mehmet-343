@@ -1,6 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=210&section=header&text=Mehmet%20S%C3%BCha%20Akyel&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20AI%2C%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:1e3a8a,70:0284c7,100:38bdf8&height=230&section=header&text=Mehmet%20S%C3%BCha%20Akyel&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Computer%20Engineering%20%7C%20AI%2C%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 </div>
+
+<p align="center">
+  <a href="https://suhaakyel.tech">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%92%BB;Yapay+Zek%C3%A2+%26+G%C3%B6r%C3%BCnt%C3%BC+%C4%B0%C5%9Fleme+Geli%C5%9Ftiricisi+%F0%9F%A4%96;Full-Stack+Web+%26+Mobil+Uygulama+Geli%C5%9Ftirici+%F0%9F%9A%80;TEKNOFEST+2025+Finalisti+%F0%9F%8F%86" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://suhaakyel.tech" target="_blank">
@@ -17,45 +23,29 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/TEKNOFEST%202025-Finalist%20%F0%9F%8F%86-DC2626?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=Mehmet-343&label=Ziyaret%C3%A7i&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+</p>
+
 <br/>
 
-### Hakkımda
-
-Merhaba! Ben **Süha**, Bitlis Eren Üniversitesi **Bilgisayar Mühendisliği** öğrencisiyim. Gerçek dünya problemlerine odaklanan yapay zekâ tabanlı görüntü işleme sistemleri, coğrafi bilgi sistemleri (CBS), mobil uygulamalar ve modern web servisleri geliştiriyorum.
-
-- 🏆 **TEKNOFEST 2025 Finalisti** — *Engelsiz Rota* projesi ile erişilebilirlik ve mobilite alanında final deneyimi
-- 💻 **Odak Alanlarım:** Yapay Zekâ & Görüntü İşleme (YOLOv8, OpenCV), Full-Stack Web (Node.js, Express, JavaScript) ve Mobil Uygulama Geliştirme (Flutter)
-- 🛡️ **Siber Güvenlik & Sistem:** Linux komut satırı, ağ analizi ve CTF pratikleri
-- 🌐 **Kişisel Web & Blog:** [suhaakyel.tech](https://suhaakyel.tech)
-
----
-
-### Öne Çıkan Projelerim
-
-| Proje | Açıklama | Teknolojiler |
-| :--- | :--- | :--- |
-| **[Engelsiz Rota](https://github.com/Mehmet-343/engelsiz_rota)** | Görme ve fiziksel engelli bireyler için erişilebilir navigasyon ve mobilite çözümü (TEKNOFEST 2025 Finalisti) | `Flutter` `Dart` `Firebase` |
-| **[GeoClean](https://suhaakyel.tech/projelerim.html)** | Çevre kirliliği noktalarının harita tabanlı bildirilmesi, takibi ve doğrulanması platformu | `GIS` `Web` `Mobile` |
-| **Üretiz-AI** | Endüstriyel üretim hatlarında yüzey ve paketleme hatalarını tespit eden görüntü işleme sistemi | `Python` `YOLOv8` `Computer Vision` |
-| **[TaskFlow API](https://github.com/Mehmet-343/taskflow-api)** | Yazılım ekipleri için görev ve sprint yönetimi sağlayan RESTful backend servisi | `Node.js` `Express.js` `REST API`[cite: 28] |
-
----
-
-### Teknoloji Yığınım (Tech Stack)
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,express,cs,dart,flutter,html,css,mysql,firebase,linux,git,github,vscode,postman" />
-</p>
-
----
-
-### GitHub İstatistiklerim
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mehmet-343&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mehmet-343&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="175" />
-</p>
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 </div>
+
+<br/>
+
+### 👨‍💻 Geliştirici Profili
+
+```yaml
+developer:
+  name: "Mehmet Süha Akyel"
+  university: "Bitlis Eren Üniversitesi — Bilgisayar Mühendisliği"
+  achievement: "TEKNOFEST 2025 Finalisti (Engelsiz Rota)"
+  focus:
+    - "Yapay Zekâ & Bilgisayarlı Görü (YOLOv8, OpenCV, PyTorch)"
+    - "Full-Stack Web Geliştirme (Node.js, Express.js, REST API)"
+    - "Mobil Uygulama Geliştirme (Flutter & Dart)"
+    - "Coğrafi Bilgi Sistemleri (GIS) & Akıllı Şehir Çözümleri"
+  website: "[https://suhaakyel.tech](https://suhaakyel.tech)"
