@@ -4,7 +4,7 @@
 
 <div align="center">
   <h1>Merhaba, Ben Mehmet Süha Akyel 👋</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=0EA5E9&center=true&vCenter=true&width=850&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%92%BB;Yapay+Zek%C3%A2+%26+Bilgisayarl%C4%B1+G%C3%B6r%C3%BC+Geli%C5%9Ftiricisi+%F0%9F%A4%96;Full-Stack+Web+%26+Mobil+Uygulama+Geli%C5%9Ftirici+%F0%9F%9A%80;TEKNOFEST+2025+Finalisti+%F0%9F%8F%86" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=0EA5E9&center=true&vCenter=true&width=700&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%8E%93;Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftiricisi+%F0%9F%92%BB" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/TEKNOFEST%202025-Finalist%20%F0%9F%8F%86-DC2626?style=for-the-badge&logo=rocket&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bilgisayar%20M%C3%BChendisli%C4%9Fi-Bitlis%20Eren%20%C3%9Cniversitesi-1E3A8A?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bitlis%20Eren%20%C3%9Cniversitesi-Bilgisayar%20M%C3%BChendisli%C4%9Fi-1E3A8A?style=for-the-badge&logo=academia&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=Mehmet-343&label=Ziyaret%C3%A7i&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -45,25 +45,24 @@
       <ul>
         <li>🎓 <b>Bitlis Eren Üniversitesi</b> Bilgisayar Mühendisliği öğrencisiyim.</li>
         <li>🏆 <b>TEKNOFEST 2025 Finalisti</b> olarak <i>Engelsiz Rota</i> projesiyle erişilebilir navigasyon ve akıllı mobilite alanında final deneyimi yaşadım.</li>
-        <li>🤖 <b>Yapay Zekâ & Bilgisayarlı Görü:</b> YOLOv8, OpenCV ve PyTorch ile nesne tespiti, yüzey kusuru analizi ve akıllı şehir modelleri geliştiriyorum.</li>
-        <li>🌐 <b>Full-Stack & Mobil:</b> Node.js, Express.js ve Flutter ile uçtan uca modern web servisleri ve mobil uygulamalar inşa ediyorum.</li>
+        <li>🤖 <b>Yapay Zekâ & Görüntü İşleme:</b> Nesne tespiti, yüzey kusuru analizi ve akıllı şehir modelleri geliştiriyorum.</li>
+        <li>🌐 <b>Full-Stack & Mobil:</b> Uçtan uca modern web servisleri, REST API mimarileri ve çapraz platform mobil uygulamalar inşa ediyorum.</li>
         <li>🗺️ <b>CBS (GIS):</b> Coğrafi bilgi sistemleri ve şehir içi erişilebilirlik analizleri üzerine çalışıyorum.</li>
-        <li>🛡️ <b>Siber Güvenlik & Sistem:</b> Linux sistem yönetimi, ağ paketi analizi (Wireshark) ve CTF pratikleri yapıyorum.</li>
       </ul>
     </td>
     <td width="45%" valign="top">
-      <h4>⚡ Developer Config (JSON)</h4>
+      <h4>⚡ Developer Profile (JSON)</h4>
 
 ```json
 {
   "isim": "Mehmet Süha Akyel",
-  "unvan": "Computer Engineering Student",
-  "konum": "Türkiye",
-  "uzmanlik_alanlari": [
-    "Computer Vision & AI",
+  "bolum": "Bilgisayar Mühendisliği",
+  "unvan": "Yazılım Geliştiricisi",
+  "odak_alanlari": [
+    "Artificial Intelligence & Vision",
     "Full-Stack Web Development",
-    "Cross-Platform Mobile (Flutter)",
-    "GIS & Spatial Analysis"
+    "Mobile App Development",
+    "GIS & Smart Cities"
   ],
   "basari": "TEKNOFEST 2025 Finalist",
   "website": "suhaakyel.tech"
