@@ -4,7 +4,7 @@
 
 <div align="center">
   <h1>Merhaba, Ben Mehmet Süha Akyel 👋</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=800&color=0EA5E9&center=true&vCenter=true&width=820&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%92%BB;Yapay+Zek%C3%A2+%26+Bilgisayarl%C4%B1+G%C3%B6r%C3%BC+Geli%C5%9Ftiricisi+%F0%9F%A4%96;Full-Stack+Web+%26+Mobil+Uygulama+Geli%C5%9Ftirici+%F0%9F%9A%80;TEKNOFEST+2025+Finalisti+%F0%9F%8F%86" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=0EA5E9&center=true&vCenter=true&width=850&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%92%BB;Yapay+Zek%C3%A2+%26+Bilgisayarl%C4%B1+G%C3%B6r%C3%BC+Geli%C5%9Ftiricisi+%F0%9F%A4%96;Full-Stack+Web+%26+Mobil+Uygulama+Geli%C5%9Ftirici+%F0%9F%9A%80;TEKNOFEST+2025+Finalisti+%F0%9F%8F%86" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -28,37 +28,43 @@
   <img src="https://komarev.com/ghpvc/?username=Mehmet-343&label=Ziyaret%C3%A7i&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
 
+<br/>
+
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 </div>
 
 <br/>
 
+### 👨‍💻 Hakkımda & Geliştirici Kimliğim
+
 <table>
   <tr>
     <td width="55%" valign="top">
-      <h3>👨‍💻 Hakkımda</h3>
+      <h4>Ben Kimim?</h4>
       <ul>
         <li>🎓 <b>Bitlis Eren Üniversitesi</b> Bilgisayar Mühendisliği öğrencisiyim.</li>
-        <li>🏆 <b>TEKNOFEST 2025 Finalisti</b> olarak <i>Engelsiz Rota</i> projesiyle erişilebilirlik ve akıllı mobilite alanında final deneyimi yaşadım.</li>
-        <li>🤖 <b>Yapay Zekâ & Görüntü İşleme:</b> YOLOv8, OpenCV ve PyTorch ile nesne tespiti ve kalite kontrol sistemleri geliştiriyorum.</li>
+        <li>🏆 <b>TEKNOFEST 2025 Finalisti</b> olarak <i>Engelsiz Rota</i> projesiyle erişilebilir navigasyon ve akıllı mobilite alanında final deneyimi yaşadım.</li>
+        <li>🤖 <b>Yapay Zekâ & Bilgisayarlı Görü:</b> YOLOv8, OpenCV ve PyTorch ile nesne tespiti, yüzey kusuru analizi ve akıllı şehir modelleri geliştiriyorum.</li>
         <li>🌐 <b>Full-Stack & Mobil:</b> Node.js, Express.js ve Flutter ile uçtan uca modern web servisleri ve mobil uygulamalar inşa ediyorum.</li>
         <li>🗺️ <b>CBS (GIS):</b> Coğrafi bilgi sistemleri ve şehir içi erişilebilirlik analizleri üzerine çalışıyorum.</li>
+        <li>🛡️ <b>Siber Güvenlik & Sistem:</b> Linux sistem yönetimi, ağ paketi analizi (Wireshark) ve CTF pratikleri yapıyorum.</li>
       </ul>
     </td>
     <td width="45%" valign="top">
-      <h3>⚡ Hızlı Bakış (JSON)</h3>
+      <h4>⚡ Developer Config (JSON)</h4>
 
 ```json
 {
   "isim": "Mehmet Süha Akyel",
+  "unvan": "Computer Engineering Student",
   "konum": "Türkiye",
-  "odak": [
-    "Computer Vision",
-    "Full-Stack Web",
-    "Mobile Dev (Flutter)",
-    "GIS & Smart Cities"
+  "uzmanlik_alanlari": [
+    "Computer Vision & AI",
+    "Full-Stack Web Development",
+    "Cross-Platform Mobile (Flutter)",
+    "GIS & Spatial Analysis"
   ],
   "basari": "TEKNOFEST 2025 Finalist",
-  "web": "suhaakyel.tech"
+  "website": "suhaakyel.tech"
 }
