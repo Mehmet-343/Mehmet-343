@@ -1,10 +1,14 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0EA5E9,100:38BDF8&height=140&section=header&text=Mehmet%20S%C3%BCha%20Akyel&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=16" width="100%" />
+</div>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </div>
 
 <div align="center">
   <h1>Merhaba, Ben Mehmet Süha Akyel 👋</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=900&color=0EA5E9&center=true&vCenter=true&width=700&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%8E%93;Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftiricisi+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=900&color=0EA5E9&center=true&vCenter=true&width=700&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%8E%93;Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftiricisi+%F0%9F%92%BB;Yapay+Zek%C3%A2+%26+G%C3%B6r%C3%BCnt%C3%BC+%C4%B0%C5%9Fleme+Geli%C5%9Ftiricisi+%F0%9F%A4%96;TEKNOFEST+2025+Finalisti+%F0%9F%8F%86" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -24,6 +28,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/TEKNOFEST%202025-Finalist%20%F0%9F%8F%86-DC2626?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/Odak-AI%20%7C%20Full--Stack%20%7C%20Mobile%20%7C%20GIS-0F172A?style=for-the-badge&logo=codeforces&logoColor=38BDF8" />
   <img src="https://komarev.com/ghpvc/?username=Mehmet-343&label=Ziyaret%C3%A7i&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -81,6 +86,59 @@
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="60" height="60" alt="Bash" />
       <br /><b>Bash / Shell</b>
       <br /><sub>Linux & Sistem</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+## 🛠️ Framework, Kütüphane & Araç Ekosistemim
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="52" height="52" alt="React" />
+      <br /><b>ReactJS</b>
+      <br /><sub>Frontend UI</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="52" height="52" alt="Flutter" />
+      <br /><b>Flutter</b>
+      <br /><sub>Cross-Platform</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="52" height="52" alt="OpenCV" />
+      <br /><b>OpenCV & AI</b>
+      <br /><sub>Görüntü İşleme</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="52" height="52" alt="Node.js" />
+      <br /><b>Node.js</b>
+      <br /><sub>REST API</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="52" height="52" alt="Git" />
+      <br /><b>Git & GitHub</b>
+      <br /><sub>Versiyon Kontrol</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="52" height="52" alt="Linux" />
+      <br /><b>Linux</b>
+      <br /><sub>Sunucu & Ortam</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="52" height="52" alt="Docker" />
+      <br /><b>Docker</b>
+      <br /><sub>Konteyner</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="52" height="52" alt="VS Code" />
+      <br /><b>VS Code</b>
+      <br /><sub>Geliştirme Ortamı</sub>
     </td>
   </tr>
 </table>
