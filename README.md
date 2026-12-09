@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0EA5E9,100:38BDF8&height=140&section=header&text=Mehmet%20S%C3%BCha%20Akyel&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 </div>
 
 <div align="center">
