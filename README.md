@@ -25,8 +25,8 @@
   <a href="https://instagram.com/suha_akyel" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-@suha__akyel-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://open.spotify.com/user/dxrndews5lt2ck175appcbnw7?si=c1ec76d116f14dc5" target="_blank">
-    <img src="https://img.shields.io/badge/Spotify-Playlist-1DB954?style=for-the-badge&logo=spotify&logoColor=white" />
+  <a href="https://github.com/Mehmet-343" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Mehmet--343-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -36,10 +36,34 @@
   <img src="https://komarev.com/ghpvc/?username=Mehmet-343&label=Ziyaret%C3%A7i&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Mehmet-343?style=for-the-badge&logo=github&label=Takip%C3%A7i&color=0284C7&labelColor=0F172A" />
+  <img src="https://img.shields.io/github/stars/Mehmet-343?style=for-the-badge&logo=github&label=Toplam%20%E2%AD%90&color=F59E0B&labelColor=0F172A" />
+  <img src="https://img.shields.io/github/repositories/Mehmet-343?style=for-the-badge&logo=github&label=Repo&color=10B981&labelColor=0F172A" />
+  <img src="https://img.shields.io/github/created-at/Mehmet-343?style=for-the-badge&logo=github&label=Katıldı&color=8B5CF6&labelColor=0F172A" />
+</p>
+
+<p align="center">
+  <b>📍 Bitlis, Türkiye</b> &nbsp;•&nbsp; <b>🎓 Bitlis Eren Üniversitesi</b> &nbsp;•&nbsp; <b>🏆 TEKNOFEST 2025 Finalisti</b> &nbsp;•&nbsp; <b>🌐 TR / EN</b>
+</p>
+
 <br/>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<br/>
+
+## 📑 İçindekiler
+
+<div align="center">
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| [💻 Yeteneklerim](#-yeteneklerim) | [🛠️ Ekosistem](#️-framework-kütüphane--araç-ekosistemim) | [👨‍💻 Hakkımda](#-hakkımda--geliştirici-kimliğim) | [🚀 Projeler](#-öne-çıkan-projeler) |
+| [🏆 Başarılar](#-başarılar--yol-haritası) | [📊 İstatistikler](#-github-istatistiklerim) | [🧭 Odak Alanları](#-odak-alanlarım) | [📬 İletişim](#-i̇letişim) |
+
 </div>
 
 <br/>
@@ -189,3 +213,222 @@
   "basari": "TEKNOFEST 2025 Finalist",
   "website": "suhaakyel.tech"
 }
+```
+
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<br/>
+
+## 🧭 Odak Alanlarım
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="200">
+      <h3>🤖</h3>
+      <b>Yapay Zekâ</b><br/>
+      <sub>Nesne tespiti, derin öğrenme, yüzey kusuru analizi</sub>
+    </td>
+    <td align="center" width="200">
+      <h3>🌐</h3>
+      <b>Full-Stack</b><br/>
+      <sub>React, Node.js, REST API, SQL</sub>
+    </td>
+    <td align="center" width="200">
+      <h3>📱</h3>
+      <b>Mobil</b><br/>
+      <sub>Flutter & Dart ile çapraz platform</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="200">
+      <h3>🗺️</h3>
+      <b>CBS / GIS</b><br/>
+      <sub>Erişilebilirlik ve şehir içi rota analizi</sub>
+    </td>
+    <td align="center" width="200">
+      <h3>🔐</h3>
+      <b>Siber Güvenlik</b><br/>
+      <sub>Güvenli yazılım, Linux ve sistem güvenliği</sub>
+    </td>
+    <td align="center" width="200">
+      <h3>♿</h3>
+      <b>Erişilebilir Teknoloji</b><br/>
+      <sub>Akıllı mobilite ve kapsayıcı çözümler</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+## 🚀 Öne Çıkan Projeler
+
+<div align="center">
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>♿ Engelsiz Rota &nbsp;<img src="https://img.shields.io/badge/TEKNOFEST%202025-Finalist-DC2626?style=flat-square&logo=rocket&logoColor=white" /></h3>
+      <p>Erişilebilir navigasyon ve akıllı mobilite odaklı proje. Şehir içi erişilebilirlik analizini CBS ve yapay zekâ ile birleştirerek herkes için daha kapsayıcı rotalar sunmayı hedefler.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+        <img src="https://img.shields.io/badge/GIS-10B981?style=flat-square&logo=openstreetmap&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+</div>
+
+<p align="center">
+  <a href="https://github.com/Mehmet-343?tab=repositories">
+    <img src="https://img.shields.io/badge/T%C3%BCm%20Projelerim%20%E2%86%92-0284C7?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<br/>
+
+## 🏆 Başarılar & Yol Haritası
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h2>🏆</h2>
+      <b>2025</b><br/>
+      TEKNOFEST Finalisti<br/>
+      <sub>Engelsiz Rota</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>🎓</h2>
+      <b>Devam Ediyor</b><br/>
+      Bilgisayar Mühendisliği<br/>
+      <sub>Bitlis Eren Üniversitesi</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>🤖</h2>
+      <b>Hedef</b><br/>
+      İleri Seviye AI & CV<br/>
+      <sub>Gerçek zamanlı görüntü işleme</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>🔐</h2>
+      <b>Hedef</b><br/>
+      Siber Güvenlik<br/>
+      <sub>Güvenli ve sağlam yazılım</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+## 📊 GitHub İstatistiklerim
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mehmet-343&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mehmet-343&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Mehmet-343&theme=tokyonight&hide_border=true&background=0F172A&ring=0EA5E9&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mehmet-343&theme=tokyonight" height="170" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mehmet-343&theme=tokyonight" height="170" alt="Repos per Language" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mehmet-343&theme=tokyonight" height="170" alt="Most Commit Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mehmet-343&theme=tokyonight" height="170" alt="Stats" />
+</div>
+
+<br/>
+
+### 📈 Katkı Aktivitesi
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mehmet-343&bg_color=0F172A&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&area_color=0284C7&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<br/>
+
+### 🏅 Kupalar
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Mehmet-343&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="Trophies" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<br/>
+
+## 💬 Günün Sözü
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Quote" />
+</div>
+
+<br/>
+
+## 😄 Geliştirici Esprisi
+
+<div align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Dev Joke" />
+</div>
+
+<br/>
+
+## 📬 İletişim
+
+<div align="center">
+  <p>Bir proje fikrin, iş birliği teklifin ya da sadece sohbet etmek istediğin bir konu varsa bana ulaşabilirsin! 🤝</p>
+
+  <a href="https://suhaakyel.tech" target="_blank">
+    <img src="https://img.shields.io/badge/Web%20Sitem-suhaakyel.tech-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mehmet-s%C3%BCha-akyel-0414a8300" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Ba%C4%9Flant%C4%B1%20Kur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/suha_akyel" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Takip%20Et-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Kod+yaz%2C+%C3%B6%C4%9Fren%2C+payla%C5%9F+%F0%9F%9A%80;Herkes+i%C3%A7in+eri%C5%9Filebilir+teknoloji+%E2%99%BF;Profilimi+ziyaret+etti%C4%9Fin+i%C3%A7in+te%C5%9Fekk%C3%BCrler+%F0%9F%92%99" alt="Footer Typing" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="#">
+    <img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F%20Yukar%C4%B1%20%C3%87%C4%B1k-0F172A?style=for-the-badge&labelColor=0284C7" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0284C7,100:0F172A&height=120&section=footer" width="100%" />
+</div>
